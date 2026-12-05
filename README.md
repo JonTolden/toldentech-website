@@ -19,7 +19,7 @@ npm run check
 npm run dev
 ```
 
-The preview defaults to `http://127.0.0.1:18076`. Set `PORT` to choose a different port. The build uses pinned Three.js and esbuild versions and writes browser bundles to `assets/`. Commit the generated bundles along with the source changes, because GitHub Pages serves the repository directly. No runtime package service or third-party analytics is required.
+The preview defaults to `http://127.0.0.1:18076`. Set `PORT` to choose a different port. Use Node.js 24, matching the deployment workflow. The build uses pinned Three.js and esbuild versions and writes browser bundles to `assets/`. GitHub Actions rebuilds those bundles from the committed source before every deployment, so source edits do not depend on a manually updated bundle. No runtime package service or third-party analytics is required.
 
 ## Project sources
 
@@ -34,4 +34,10 @@ Use normal scrolling, the chapter controls or the continue button to explore. Th
 
 ## Publishing
 
-GitHub Pages publishes the `main` branch at the repository root. Keep `.nojekyll`. Domain settings and the `CNAME` file are managed separately from the frontend build. The repository's collaborator list controls who can push and publish updates.
+The **Build and deploy Tolden** workflow in `.github/workflows/pages.yml` publishes every push to `main`. It installs the lockfile with `npm ci`, builds the frontend, runs the project and navigation checks, and deploys only `index.html`, `style.css` and `assets/`. Development source, tests, `node_modules`, repository metadata and other root files are excluded from the public artifact. A failed build or check prevents deployment.
+
+One-time repository setup: under **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source. Keep the custom domain and HTTPS settings configured in that same Pages settings screen. The existing `CNAME` file can remain in the repository, but a custom-workflow deployment gets its domain configuration from Pages settings.
+
+For future updates, commit the source and new project assets to `main`, then check **Actions → Build and deploy Tolden** for the build and deployment result. To redeploy the current source without a new commit, use **Run workflow** and select `main`. Manual runs on other branches can build, but cannot deploy the production site.
+
+Official GitHub actions are pinned to verified commit SHAs. The build job has read-only repository/Pages permissions; only the deployment job receives Pages write and OpenID Connect token permissions. Concurrent deployments are serialized so an in-progress release is not interrupted. The repository's collaborator list controls who can push and publish updates.
