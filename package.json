@@ -1,0 +1,1 @@
+{"name":"tolden-technologies","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","check":"node --test tests/smoke.test.mjs tests/navigation.test.mjs","dev":"node scripts/serve.mjs"},"dependencies":{"three":"0.180.0"},"devDependencies":{"esbuild":"0.25.10","linkedom":"0.18.12"}}

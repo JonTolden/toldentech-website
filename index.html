@@ -1,43 +1,32 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Tolden Tech</title>
-    <style>
-      :root {
-        color-scheme: light;
-        font-family: system-ui, sans-serif;
-        color: #000;
-        background: #fff;
-      }
-
-      body {
-        margin: 0;
-      }
-
-      main {
-        padding: clamp(1rem, 4vw, 3rem);
-        font-size: 1rem;
-        line-height: 1.5;
-      }
-
-      a,
-      a:visited {
-        color: #000;
-        text-decoration: underline;
-        text-underline-offset: 0.15em;
-      }
-
-      a:focus-visible {
-        outline: 2px solid #000;
-        outline-offset: 4px;
-      }
-    </style>
-  </head>
-  <body>
-    <main>
-      <a href="https://github.com/tstolpe29/toldentech-website">enter your projects here using AI agent</a>
-    </main>
-  </body>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dfe6e3">
+  <meta name="description" content="Tolden Technologies. Hardware and embedded systems by Jon Tolden. Explore DAQ Lite and STM32WLE LoRa from circuit architecture to the next stage of development.">
+  <meta property="og:title" content="Tolden Technologies — Ideas, in hardware."><meta property="og:description" content="Explore the hardware and embedded systems of Jon Tolden."><meta property="og:type" content="website">
+  <title>Tolden Technologies — Ideas, in hardware.</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e0e6e4'/%3E%3Cpath d='M12 15h40v9H37v27H27V24H12z' fill='%23252f2e'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css"><link rel="preload" href="./assets/daq/board-poster.webp" as="image">
+</head>
+<body>
+  <a class="skip-link" href="#journey">Skip to project experience</a>
+  <div id="visual-stage" aria-hidden="true"><img id="board-poster" src="./assets/daq/board-poster.webp" alt="" fetchpriority="high"><canvas id="world"></canvas><div class="stage-grain"></div><div class="stage-vignette"></div></div>
+  <header class="site-header">
+    <a class="wordmark" href="#overview" aria-label="Tolden Technologies home"><span class="wordmark-main">TOLDEN<span class="mark-square">[T]</span></span><span class="wordmark-sub">TECHNOLOGIES</span></a>
+    <div class="header-center" aria-hidden="true">HARDWARE / SYSTEMS / EXPLORATION</div>
+    <nav class="main-nav" aria-label="Main navigation"><button class="text-button" data-open="projects-dialog">PROJECTS <span class="project-count">[02]</span></button><button class="text-button" data-open="about-dialog">ABOUT <span class="button-plus">+</span></button></nav>
+  </header>
+  <div class="viewport-instrument" aria-hidden="true"><span class="instrument-corner corner-tl"></span><span class="instrument-corner corner-tr"></span><span class="instrument-corner corner-bl"></span><span class="instrument-corner corner-br"></span><span class="instrument-label">T / EXPERIMENT ARCHIVE</span><span id="instrument-coordinate">VIEW_001</span></div>
+  <div class="specimen-label" aria-hidden="true"><span class="specimen-rule"></span><span id="specimen-name">DAQ Lite</span><span class="specimen-sub" id="specimen-sub">JON TOLDEN / PROJECT 001</span></div>
+  <div id="hotspot-label" class="hotspot" aria-hidden="true"><span class="hotspot-point"></span><span class="hotspot-line"></span><span class="hotspot-text"></span></div>
+  <main id="journey" tabindex="-1" aria-label="Tolden project experience"><div id="chapters"></div><noscript><article class="no-script-copy"><p class="eyebrow">JON TOLDEN / PROJECT 001</p><h1>DAQ Lite</h1><p>A 90 × 65 mm, six-layer acquisition and control board. Current stage: hardware design.</p><p><a href="./assets/documents/daq-current-schematic.pdf">Open the schematic</a> · <a href="https://github.com/tstolpe29/toldentech-website">Explore on GitHub</a></p></article></noscript></main>
+  <aside class="chapter-navigation" aria-label="Experience chapters"><div id="chapter-buttons"></div><div class="chapter-position"><span id="chapter-current">01</span><span class="chapter-divider">/</span><span id="chapter-total">05</span></div></aside>
+  <footer class="site-footer"><button id="advance" class="scroll-cue" aria-label="Continue to the next chapter"><span class="scroll-glyph" aria-hidden="true"><span></span></span><span id="advance-label">SCROLL TO EXPLORE</span></button><div class="footer-center"><span id="chapter-name">THE IDEA</span><span class="footer-slash">/</span><span id="scroll-percent">000</span></div><a class="source-link" href="https://github.com/tstolpe29/toldentech-website" target="_blank" rel="noopener noreferrer">GITHUB <span aria-hidden="true">[+]</span></a><div class="journey-progress" aria-hidden="true"><span id="journey-progress-fill"></span></div></footer>
+  <div id="loading-status" class="loading-status" role="status" aria-live="polite"><span class="loading-mark"></span>ASSEMBLING THE VIEW <span id="load-percent">00</span></div>
+  <dialog id="projects-dialog" class="overlay" aria-labelledby="projects-title"><div class="overlay-top"><span>TOLDEN / PROJECT INDEX</span><button class="close-button" data-close aria-label="Close projects">CLOSE <span>×</span></button></div><div class="overlay-content project-index"><p class="eyebrow">RESEARCH, MADE PHYSICAL.</p><h2 id="projects-title">THE COLLECTION.</h2><div id="project-list"></div><a class="add-project" href="https://github.com/tstolpe29/toldentech-website" target="_blank" rel="noopener noreferrer"><span>[+]</span> Enter your projects here using AI agent</a></div><div class="overlay-bottom">AN EVOLVING ARCHIVE BY JON TOLDEN</div></dialog>
+  <dialog id="details-dialog" class="overlay details-overlay" aria-labelledby="details-title"><div class="overlay-top"><span id="details-identifier">TOLDEN / PROJECT 001</span><button class="close-button" data-close aria-label="Close project details">CLOSE <span>×</span></button></div><div class="overlay-content details-content"><p class="eyebrow" id="details-status">HARDWARE DESIGN</p><h2 id="details-title">DAQ Lite</h2><div class="details-tabs" role="tablist" aria-label="Project details"><button role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" data-tab="overview">OVERVIEW</button><button role="tab" id="tab-schematic" aria-selected="false" aria-controls="panel-schematic" data-tab="schematic" tabindex="-1">SCHEMATIC</button><button role="tab" id="tab-firmware" aria-selected="false" aria-controls="panel-firmware" data-tab="firmware" tabindex="-1">DEVELOPMENT</button></div><section class="details-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0"></section><section class="details-panel schematic-panel" id="panel-schematic" role="tabpanel" aria-labelledby="tab-schematic" tabindex="0" hidden></section><section class="details-panel" id="panel-firmware" role="tabpanel" aria-labelledby="tab-firmware" tabindex="0" hidden></section></div></dialog>
+  <dialog id="about-dialog" class="overlay" aria-labelledby="about-title"><div class="overlay-top"><span>TOLDEN / ABOUT</span><button class="close-button" data-close aria-label="Close about">CLOSE <span>×</span></button></div><div class="overlay-content about-content"><p class="eyebrow">INDEPENDENT HARDWARE & EMBEDDED SYSTEMS</p><h2 id="about-title">IDEAS ARE<br>JUST THE START.</h2><p>This is the evolving project archive of <strong>Jon Tolden</strong> — a place for circuits, firmware, and the work of bringing them together.</p><p>From acquisition and control to embedded radio, each entry follows an idea into its physical form.</p><a class="inline-link" href="https://github.com/tstolpe29/toldentech-website" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">[+]</span></a></div><div class="overlay-bottom">TOLDEN TECHNOLOGIES / BY JON TOLDEN</div></dialog>
+  <script type="module" src="./assets/app.js"></script>
+</body>
 </html>

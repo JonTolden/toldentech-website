@@ -1,0 +1,42 @@
+{
+  "dimensions_mm": {
+    "width": 36,
+    "depth": 19,
+    "thickness": 1.6
+  },
+  "coordinates": "metres, Y-up; board centred around X/Z origin; front side faces +Y",
+  "layers": 4,
+  "footprint_count": 53,
+  "glb_bytes": 4330220,
+  "mesh_count": 61,
+  "draw_calls": 123,
+  "hotspots": {
+    "mcu": [
+      -0.0004428,
+      0.0023,
+      0.00183
+    ],
+    "rf": [
+      0.01032,
+      0.002,
+      8e-05
+    ],
+    "power": [
+      -0.01426,
+      0.0026,
+      -0.00014
+    ],
+    "clock": [
+      -0.000585,
+      0.0026,
+      -0.00697
+    ],
+    "antenna": [
+      0.0162,
+      0.003,
+      8e-05
+    ]
+  },
+  "source": "User-supplied STM32WLE LoRa.kicad_pcb",
+  "limitations": "Native installed KiCad models are retained. Six absent custom models use dimensioned package envelopes, with illustrative heights where manufacturer models were unavailable."
+}

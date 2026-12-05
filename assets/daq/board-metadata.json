@@ -1,0 +1,65 @@
+{
+  "dimensions_mm": {
+    "width": 90,
+    "depth": 65,
+    "thickness": 1.6
+  },
+  "coordinates": "metres,Y-up;board centred aroundXZorigin;frontsidefaces+Y",
+  "layers": 6,
+  "footprint_count": 192,
+  "glb_bytes": 2980280,
+  "mesh_count": 1,
+  "draw_calls": 24,
+  "hotspots": {
+    "mcu": [
+      -0.0059861,
+      0.003,
+      2.6249e-05
+    ],
+    "analog": [
+      0.018660001,
+      0.003,
+      1e-05
+    ],
+    "power": [
+      -0.0150775,
+      0.004,
+      0.01762
+    ],
+    "usb": [
+      -0.04044,
+      0.004,
+      0.02046
+    ],
+    "memory": [
+      0.03242,
+      0.003,
+      0.01183
+    ],
+    "thermocouple": [
+      0.03874,
+      0.0096,
+      1e-05
+    ],
+    "adc": [
+      0.018660001,
+      0.003,
+      1e-05
+    ]
+  },
+  "source": "User-supplied DAQ Lite.kicad_pcb",
+  "limitations": "Installed KiCad models matched to source pad patterns supplement missing custom library models. Five unavailable connector/ADC models use dimensioned envelopes. Thermocouple connector height is illustrative. Green finish is a presentation material on native copper/body geometry because native soldermask export was unavailable.",
+  "compression": "EXT_meshopt_compression; load with Three.js GLTFLoader.setMeshoptDecoder(MeshoptDecoder). Geometry retains 2-micrometre quantization.",
+  "validation": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "triangle_count": 377213,
+  "optimization": "Rigid board geometry merged globally by material; source anchors preserved in GLB extras.",
+  "optimization_validation": {
+    "previous_draw_calls": 474,
+    "current_draw_calls": 24,
+    "mean_absolute_render_channel_difference_255": 0.10851767676767676,
+    "pixels_with_any_channel_difference_gt32_percent": 0.008333333333333333
+  }
+}
